@@ -1,0 +1,19 @@
+{
+  "servers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["@modelcontextprotocol/server-playwright", "--port", "3001"],
+      "env": {
+        "PLAYWRIGHT_BROWSERS_PATH": "/path/to/playwright/browsers"
+      },
+      "timeout": 30000,
+      "transport": "stdio"
+    }
+  },
+  "clients": {
+    "default": {
+      "server": "playwright",
+      "timeout": 10000
+    }
+  }
+}
