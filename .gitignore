@@ -1,0 +1,39 @@
+# System and personal directories
+.SwitchHosts/
+.android/
+.claude.json*
+.claude/
+.config/
+.gitconfig
+.heyboxacc.conf
+.icube-remote-ssh/
+.local/
+.next/
+.trae*/
+3D Objects/
+AMDRM_Install.log
+AppData/
+ansel/
+BullseyeCoverageError.txt
+Contacts/
+Desktop/
+Documents/
+Downloads/
+Favorites/
+Links/
+Music/
+NTUSER.DAT*
+ntuser.*
+nul
+OneDrive/
+Pictures/
+Saved Games/
+Searches/
+src/
+SystemPatch.zip
+UIDowner/
+update.info
+Videos/
+WebComponents/
+WPS Cloud Files/
+WPSDrive/
